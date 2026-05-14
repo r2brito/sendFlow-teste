@@ -1,0 +1,10 @@
+# Ignorar
+node_modules/
+web/node_modules/
+web/dist/
+functions/node_modules/
+functions/lib/
+*.log
+.env
+.env.local
+.firebase/

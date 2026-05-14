@@ -1,0 +1,19 @@
+import { defineConfig } from 'vitest/config'
+import react from '@vitejs/plugin-react'
+
+export default defineConfig({
+  plugins: [react()],
+  test: {
+    environment: 'jsdom',
+    setupFiles: './src/test/setup.ts',
+    globals: true,
+    env: {
+      VITE_FIREBASE_API_KEY: 'demo',
+      VITE_FIREBASE_AUTH_DOMAIN: 'demo.firebaseapp.com',
+      VITE_FIREBASE_PROJECT_ID: 'demo',
+      VITE_FIREBASE_STORAGE_BUCKET: 'demo.appspot.com',
+      VITE_FIREBASE_MESSAGING_SENDER_ID: '123',
+      VITE_FIREBASE_APP_ID: '1:123:web:abc',
+    },
+  },
+})
